@@ -21,7 +21,6 @@ keep_files:
 # Exclude non-page files and tooling from processing (served as-is or ignored).
 exclude:
   - README.md
-  - CHANGELOG.md
   - CHECKLIST.md
   - git.sh
   - git.bat

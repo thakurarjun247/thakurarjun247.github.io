@@ -1,0 +1,23 @@
+========================================
+WHATSAPP STATUS — post STATUS 1 first, then STATUS 2 right after.
+Viewers see statuses in posting order, so the link lands "next".
+WhatsApp formatting: *bold* works. Limit per status: 700 characters, 10 line breaks.
+========================================
+
+--- MESSAGE TO THE TEAM (forward this, then the two statuses) ---
+
+Hi team, we're hiring a Creative Lead for AI Video. Please post these two WhatsApp statuses today, in this order: Status 1 first, then Status 2 (the link) right after. Copy them exactly as they are. If anyone in your network makes AI videos, send them the link directly too. Thanks!
+
+--- STATUS 1 ---
+
+*We're hiring: Creative Lead, AI Video*
+Remote (India) · Full-time
+
+Make cinematic AI Reels and lead a small creative team.
+
+*Apply link in the next status* 👉
+
+--- STATUS 2 ---
+
+*Apply here:*
+https://arjunthakur.dev/careers/creative-lead-ai-video.html

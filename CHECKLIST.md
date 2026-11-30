@@ -61,7 +61,6 @@ author callout). Then update these **5** files:
 
 Optional / judgment call:
 - [ ] **`llms.txt`** — only lists `/blog.html` generally, not individual posts, so no per-post edit is required. Optionally add a "Latest Articles" section if you want AI crawlers to see individual posts.
-- [ ] **`CHANGELOG.md`** — add an entry if you're tracking changes.
 - [ ] **`social/`** — optional promo copy (LinkedIn/X/Medium), mirroring existing `social/*-post-*` files. Note: `social/` is `Disallow`ed in robots.txt.
 
 **Do NOT need updating per post:** `robots.txt` (wildcard `Allow: /`), `404.html`, `index.html` (no per-post list), `README.md`, training/service pages.
@@ -75,7 +74,6 @@ Optional / judgment call:
 - [ ] **`sitemap.html`** — add a `project-card` under the right section (Main / Training & Mentoring / Writing).
 - [ ] **`llms.txt`** — add a bullet under `## Site Pages` (top-level pages ARE listed here).
 - [ ] **Nav menu** — if it's a primary page, add one `{% if %}` line to `_includes/nav.html` (shared, edit once). Current nav: Home, Consulting, Training, Speaking, Blog, Resume, Team, Careers, Contact (FAQ lives in the footer).
-- [ ] **`CHANGELOG.md`** — optional entry.
 
 **Do NOT need updating:** `robots.txt` (wildcard), `feed.xml` (blog-only).
 
@@ -100,7 +98,6 @@ but these still apply:
       `{% include footer.html %}`, never a hardcoded copy.
 - [ ] **Shared/global copy** — if the same block (footer, contact details, tagline) is duplicated across
       pages, update every copy so they don't drift.
-- [ ] **`CHANGELOG.md`** — optional entry.
 
 **Do NOT need updating:** `feed.xml` (unless a blog post's own content changed), `robots.txt`.
 
@@ -115,7 +112,7 @@ but these still apply:
 - `feed.xml` dates are RFC-822 (`Mon, 13 Jul 2026 ...`); `sitemap.xml` and JSON-LD dates are ISO (`2026-07-13`). Don't mix them.
 - `ProfilePage` `dateCreated`/`dateModified` (index.html, resume.html) need a full datetime with timezone
   (`2026-07-13T00:00:00+05:30`). Date-only values raise a Search Console warning.
-- Keep the JWT post's date as `2024-11-15` everywhere (it was previously mismatched — see CHANGELOG).
+- Keep the JWT post's date as `2024-11-15` everywhere.
 - Validate JSON-LD after editing (no trailing commas, valid JSON).
 - Don't move contact details (email/phone/WhatsApp) out of crawlable HTML or JSON-LD for anti-spam —
   keep them in the `mailto:`/`tel:` href and `ContactPoint` schema even if the visible text is JS-revealed.
