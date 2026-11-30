@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 — Creative Lead, AI Video: hiring closed
+
+### Changed
+- **careers/creative-lead-ai-video.html** — marked archived / hiring closed: title, meta, OG/Twitter titles,
+  "Hiring closed" callout, embedded Google Form removed (`#apply` anchor kept with a closed note), JobPosting
+  `validThrough` set to 2026-11-30 so Google drops it from job listings.
+- **careers.html** — role moved from Open Roles to Closed Roles; meta descriptions and ItemList JSON-LD updated.
+- **llms.txt**, **sitemap.html**, **sitemap.xml** — role marked archived; lastmod bumped.
+
 ## 2026-11-08 — Homepage hero: real stats, calmer badges, mobile headline
 
 ### Fixed
