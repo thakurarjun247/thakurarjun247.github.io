@@ -66,6 +66,7 @@
     "@id": "https://arjunthakur.dev/#person",
     "name": "Arjun Thakur",
     "jobTitle": "Agentic AI Developer · AI Trainer · Principal AI Engineer / Lead AI Architect / Fractional CTO",
+    "worksFor": { "@type": "Organization", "name": "ArjunThakur.dev", "url": "https://arjunthakur.dev" },
     "description": "Agentic AI developer, AI trainer, Principal AI Engineer and Fractional CTO who builds production agentic AI systems end-to-end — LangGraph agent graphs, RAG pipelines, WebRTC voice agents, and multi-tenant AI backends. 15+ years of production engineering at Amazon and Agoda.",
     "url": "https://arjunthakur.dev",
     "homeLocation": { "@type": "Place", "name": "India" },
@@ -85,7 +86,7 @@
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hire a Technical Interviewer", "serviceType": "Interview-as-a-service and hiring-loop design for AI/ML, DSA, system design, and Java/Spring roles", "url": "https://arjunthakur.dev/hire-a-freelance-technical-interviewer.html", "provider": { "@id": "https://arjunthakur.dev/#person" } } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mock Interviews & Interview Coaching", "serviceType": "1:1 mock interviews and coaching for DSA, system design, AI/ML, and Java/Spring interviews", "url": "https://arjunthakur.dev/mock-interview-practice.html", "provider": { "@id": "https://arjunthakur.dev/#person" } } }
     ],
-    "email": "hello@arjunthakur.dev",
+    "email": "arjun@arjunthakur.dev",
     "telephone": "+91-9340158116",
     "image": "https://arjunthakur.dev/images/arjun.jpeg",
     "sameAs": [
@@ -153,7 +154,7 @@
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "dateCreated": "2024-01-01T00:00:00+05:30",
-    "dateModified": "2026-11-23T00:00:00+05:30",
+    "dateModified": "2026-12-03T00:00:00+05:30",
     "about": { "@id": "https://arjunthakur.dev/#website" },
     "mainEntity": { "@id": "https://arjunthakur.dev/#person" }
   }
@@ -569,15 +570,15 @@
       <div class="skills-grid">
         <div class="skill-category">
           <h3>Agentic AI &amp; LLMs</h3>
-          <p>LangChain, LangGraph (stateful agent graphs), RAG, semantic FAQ caching, function/tool calling, prompt engineering, evals, agent observability (LangSmith), guardrails and verifier patterns, multi-agent orchestration</p>
+          <p>LangChain, LangGraph (stateful agent graphs), RAG, semantic FAQ caching, function/tool calling, prompt engineering, evals, agent observability (LangSmith), guardrails and verifier patterns (math-verifier safety nets that re-check numerical claims), LangGraph state machine design with persistence and a re-explain loop, topic auto-tagger, multi-agent orchestration</p>
         </div>
         <div class="skill-category">
           <h3>LLM Providers &amp; Voice</h3>
-          <p>OpenAI GPT-4o / 4o-mini, Realtime API, Embeddings (text-embedding-3), Anthropic Claude, Gemini, OpenAI Whisper, WebRTC voice agents, streaming + interruption handling</p>
+          <p>OpenAI GPT-4o / 4o-mini, Realtime API, Embeddings (text-embedding-3), Anthropic Claude, Gemini, OpenAI Whisper, WebRTC voice agents (voice-first: STT + TTS + VAD + barge-in, backend-minted ephemeral tokens, server-side reasoning and verification), streaming + interruption handling</p>
         </div>
         <div class="skill-category">
           <h3>Vector &amp; Retrieval</h3>
-          <p>pgvector, embeddings (OpenAI, Cohere, BGE), hybrid search, chunking strategies, cosine-similarity caching, retrieval evals</p>
+          <p>pgvector, embeddings (OpenAI, Cohere, BGE), hybrid search, ingestion and chunking strategies, top-k retrieval over chunks, citation-grounded answers, cosine-similarity caching (semantic FAQ cache lookup, cosine threshold, cache hit rate), retrieval evals</p>
         </div>
         <div class="skill-category">
           <h3>AI-Native Backend</h3>
@@ -589,11 +590,11 @@
         </div>
         <div class="skill-category">
           <h3>Architecture</h3>
-          <p>Microservices, distributed systems, event-driven (Kafka), HLD/LLD, design patterns, SOLID, clean code, REST + OpenAPI, TDD</p>
+          <p>Microservices, distributed systems, event-driven (Kafka), HLD/LLD, design patterns, SOLID, clean code, REST + OpenAPI, TDD, role-based access (super admin, admin, user), consent flows (DPDP Act, parental-consent flow), engagement dashboard and weekly reports, LLM unit-economics (keeping per-session cost below a ceiling)</p>
         </div>
         <div class="skill-category">
           <h3>Data</h3>
-          <p>PostgreSQL, pgvector, Cassandra, DynamoDB, Redis, MongoDB, PgBouncer, Supabase (Auth + RLS)</p>
+          <p>PostgreSQL, pgvector, Cassandra, DynamoDB, Redis, MongoDB, PgBouncer, Supabase (Auth + Postgres RLS tenant isolation for multi-tenant SaaS)</p>
         </div>
         <div class="skill-category">
           <h3>Cloud &amp; DevOps</h3>
@@ -613,7 +614,7 @@
         </div>
         <div class="skill-category">
           <h3>Leadership</h3>
-          <p>Strategic planning, hiring and team growth (15+ engineers, INR 30Cr P&amp;L), mentoring, curriculum design, stakeholder management, agile/scrum, founder-mode product + GTM</p>
+          <p>Strategic planning, hiring and team growth (15+ engineers, INR 30Cr P&amp;L), mentoring, curriculum design, stakeholder management, agile/scrum, founder-mode product + GTM, client demo and PoC builds, education technology (EdTech)</p>
         </div>
       </div>
     </div>
@@ -632,7 +633,7 @@
 
         <div class="faq-card">
           <h3>Is Arjun available as a Fractional CTO or for freelance AI projects?</h3>
-          <p>Yes. Arjun is available for fractional CTO engagements, senior freelance AI engineering contracts, and full-time Lead/Principal AI Engineer roles globally. Remote-first. Contact via the form or email at hello@arjunthakur.dev.</p>
+          <p>Yes. Arjun is available for fractional CTO engagements, senior freelance AI engineering contracts, and full-time Lead/Principal AI Engineer roles globally. Remote-first. Contact via the form or email at arjun@arjunthakur.dev.</p>
         </div>
 
         <div class="faq-card">
