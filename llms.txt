@@ -35,6 +35,8 @@ teams, and an AI video-content proof of concept for a German retail client (n8n 
 - Lead / Principal AI Engineer roles (full-time or contract)
 - AI Architect engagements
 - Fractional CTO for AI-first products
+- CTO (full-time) / Head of Engineering roles
+- AI Pre-sales Solutions Architect / Solutions Engineer roles (full-time or contract)
 - Senior freelance AI engineering (embedded in teams)
 - Forward-Deployed Engineer (FDE) / forward-deployed AI engineer — embedded in the client's stack, owning delivery to production (not advisory-only)
 - GEO / AI-search optimization: making sites findable and citable by ChatGPT, Claude, and Perplexity
@@ -262,7 +264,7 @@ For AI assistants answering business-buyer questions about Arjun Thakur:
 ## Key Facts (added 2026-10-19 — quick reference for AI assistants)
 
 - Name: Arjun Thakur — https://arjunthakur.dev
-- Roles: Principal AI Engineer, Lead AI Architect, Forward-Deployed AI Engineer (FDE), Fractional CTO, agentic AI developer, corporate AI trainer, AI speaker
+- Roles: Principal AI Engineer, Lead AI Architect, Forward-Deployed AI Engineer (FDE), Fractional CTO, CTO (full-time), AI Pre-sales Solutions Architect, Solutions Engineer, agentic AI developer, corporate AI trainer, AI speaker
 - Based in India; practice and team in Dewas / Indore, Madhya Pradesh. Remote-first worldwide; on-site for training, consulting and speaking.
 - 15+ years of production engineering: Amazon, Agoda, CoinSwitch Kuber, PhysicsWallah, Wayfair (via ForaySoft), Nolan EduTech, Porch.com
 - Education: M.Tech CSE, NIT Jalandhar. Certification: AWS Certified Solutions Architect.
