@@ -155,7 +155,7 @@
                 <ul>
                     <li><strong>Watchlist shortlisting agent</strong> — native AWS Bedrock. Custom MCP
                         servers + A2A protocol, Titan embeddings, Claude for reasoning.</li>
-                    <li><strong>Yuvan (voice-first math tutor)</strong> — LangGraph + LangChain +
+                    <li><strong>Voice-first math tutor agent</strong> — LangGraph + LangChain +
                         GPT-4o-mini, pgvector, LangSmith for tracing and evals.</li>
                 </ul>
                 <p>
@@ -171,7 +171,7 @@
                     separate systems that happen to cooperate.
                 </p>
                 <p>
-                    On Yuvan, <strong>LangGraph</strong> models the whole flow as one explicit graph,
+                    On the tutor agent, <strong>LangGraph</strong> models the whole flow as one explicit graph,
                     with shared state threaded through every node:
                 </p>
 
@@ -187,7 +187,7 @@
 
                 <h2>Evals separated the two more than I expected</h2>
                 <p>
-                    This is where the gap was widest. <strong>LangSmith</strong> on Yuvan gave me
+                    This is where the gap was widest. <strong>LangSmith</strong> on the tutor agent gave me
                     per-node traces, dataset-driven regression runs, and a way to actually diff prompt
                     changes instead of eyeballing them. Every doubt is replayable — I can point at a
                     specific node, a specific input, and see exactly what happened.
@@ -208,7 +208,7 @@
                 <ul>
                     <li><strong>Watchlist:</strong> reasoning constrained strictly to structured scores +
                         retrieved news. The model doesn't get to invent context it wasn't handed.</li>
-                    <li><strong>Yuvan:</strong> a math verifier re-checks every numerical claim before the
+                    <li><strong>Tutor agent:</strong> a math verifier re-checks every numerical claim before the
                         AI is allowed to speak it.</li>
                 </ul>
                 <p>

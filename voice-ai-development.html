@@ -45,7 +45,7 @@
     "@id": "https://arjunthakur.dev/voice-ai-development.html#service",
     "serviceType": "Voice AI agent development (freelance / contract)",
     "name": "Voice AI Development",
-    "description": "Production voice AI agent development: OpenAI Realtime API + WebRTC voice agents with sub-1.5s p95 latency, barge-in interruption handling, STT/TTS pipelines, and cost control. Built by Arjun Thakur, who runs a live voice-first AI product (Yuvan) with paying customers. Remote, worldwide.",
+    "description": "Production voice AI agent development: OpenAI Realtime API + WebRTC voice agents with sub-1.5s p95 latency, barge-in interruption handling, STT/TTS pipelines, and cost control. Built by Arjun Thakur. Remote, worldwide.",
     "url": "https://arjunthakur.dev/voice-ai-development.html",
     "provider": { "@id": "https://arjunthakur.dev/#person" },
     "areaServed": "Worldwide",
@@ -67,7 +67,7 @@
     "mainEntity": [
       { "@type": "Question", "name": "What does voice AI development involve?", "acceptedAnswer": { "@type": "Answer", "text": "Building agents users talk to: real-time speech in and out (OpenAI Realtime, or STT+LLM+TTS pipelines), WebRTC transport, voice activity detection, barge-in interruption handling, latency budgets, and grounding the agent with RAG so it answers from your data." } },
       { "@type": "Question", "name": "Which voice AI stack should we use?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on latency, cost, and control requirements. I have benchmarked OpenAI Realtime, Whisper+ElevenLabs, Whisper+Coqui, and Gemini Live on real workloads — a stack-selection engagement gets you a data-backed decision instead of a guess." } },
-      { "@type": "Question", "name": "What latency can a production voice agent achieve?", "acceptedAnswer": { "@type": "Answer", "text": "With OpenAI Realtime over WebRTC and careful pipeline design, sub-1.5 second p95 response latency is achievable — that is what my own product Yuvan runs at with real users. Latency budgeting is designed in from the start, not patched in later." } },
+      { "@type": "Question", "name": "What latency can a production voice agent achieve?", "acceptedAnswer": { "@type": "Answer", "text": "With OpenAI Realtime over WebRTC and careful pipeline design, sub-1.5 second p95 response latency is achievable. Latency budgeting is designed in from the start, not patched in later." } },
       { "@type": "Question", "name": "Can you fix our existing voice agent's latency or cost?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Common wins: moving to WebRTC transport, semantic caching of frequent answers, right-sizing models per turn, tightening VAD and interruption handling, and streaming everywhere. Optimization engagements start with measurement, then attack the biggest line items." } },
       { "@type": "Question", "name": "Do you work with clients in the US and Europe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — remote-first, worldwide, with substantial US and European time-zone overlap. Engagements range from a scoped voice agent build to ongoing embedded work." } }
     ]
@@ -91,7 +91,7 @@
     <div class="container">
       <div class="callout callout--brand">
         <div class="callout-title">Why voice is different</div>
-        <p>Voice agents fail in ways chat never does: <strong>latency users can feel, interruptions mid-sentence, transcription errors compounding into wrong answers, and per-minute costs that scale with usage</strong>. I've solved each of these in a live product — Yuvan, a voice-first AI math tutor used by paying schools — and I bring those patterns to your build.</p>
+        <p>Voice agents fail in ways chat never does: <strong>latency users can feel, interruptions mid-sentence, transcription errors compounding into wrong answers, and per-minute costs that scale with usage</strong>. I've solved each of these, and I bring those patterns to your build.</p>
       </div>
     </div>
   </section>
@@ -123,7 +123,7 @@
     <div class="container">
       <div class="callout callout--muted">
         <div class="callout-title">Proof, not promises</div>
-        <p>Yuvan — my voice-first AI math tutor — runs OpenAI Realtime over WebRTC with sub-1.5s p95 latency, a math-verifier safety net, semantic FAQ caching, and multi-tenant RLS, live with 5 paying CBSE schools. Before choosing that stack I benchmarked OpenAI Realtime, Whisper+ElevenLabs, Whisper+Coqui, and Gemini Live on real student traffic.</p>
+        <p>I built a voice-based RAG proof of concept for the software arm of a global electronics company — a remote that understood spoken commands in local languages and carried them out. Before choosing a voice stack I benchmarked OpenAI Realtime, Whisper+ElevenLabs, Whisper+Coqui, and Gemini Live on latency and cost.</p>
       </div>
     </div>
   </section>
@@ -133,7 +133,7 @@
       <div class="faq-stack">
         <div class="faq-card"><h3>What does voice AI development involve?</h3><p>Real-time speech in and out (OpenAI Realtime, or STT+LLM+TTS pipelines), WebRTC transport, voice activity detection, barge-in handling, latency budgets, and RAG grounding so the agent answers from your data.</p></div>
         <div class="faq-card"><h3>Which voice AI stack should we use?</h3><p>Depends on latency, cost, and control needs. I've benchmarked OpenAI Realtime, Whisper+ElevenLabs, Whisper+Coqui, and Gemini Live on real workloads — you get a data-backed decision, not a guess.</p></div>
-        <div class="faq-card"><h3>What latency can a production voice agent achieve?</h3><p>Sub-1.5s p95 with OpenAI Realtime over WebRTC and careful pipeline design — that's what Yuvan runs at with real users.</p></div>
+        <div class="faq-card"><h3>What latency can a production voice agent achieve?</h3><p>Sub-1.5s p95 with OpenAI Realtime over WebRTC and careful pipeline design.</p></div>
         <div class="faq-card"><h3>Can you fix our voice agent's latency or cost?</h3><p>Yes — WebRTC transport, semantic caching, model right-sizing, tighter VAD, and streaming. Optimization starts with measurement, then attacks the biggest line items.</p></div>
         <div class="faq-card"><h3>Do you work with clients in the US and Europe?</h3><p>Yes — remote-first, worldwide, with substantial US and European time-zone overlap.</p></div>
       </div>
