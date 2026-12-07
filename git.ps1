@@ -13,8 +13,14 @@ if (Test-Path '.git\index.lock') {
     Remove-Item '.git\index.lock' -Force
 }
 
+# Pull FIRST. --autostash sets local edits aside, pulls, then puts them back,
+# so uncommitted changes no longer block the pull.
 Write-Host "`nGit pull..." -ForegroundColor Cyan
-git pull
+git pull --rebase --autostash
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "`nPull failed (likely a conflict). Fix it, then re-run this script." -ForegroundColor Red
+    return
+}
 
 Write-Host "`nGit add..." -ForegroundColor Cyan
 git add .
@@ -37,5 +43,9 @@ git commit -m "$commitMessage"
 
 Write-Host "`nGit push..." -ForegroundColor Cyan
 git push
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "`nPush failed. See the error above." -ForegroundColor Red
+    return
+}
 
 Write-Host "`nDone!" -ForegroundColor Green

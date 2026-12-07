@@ -57,6 +57,10 @@
       margin: 0 auto 2rem;
       line-height: 1.65;
     }
+    .nf-search { display:flex; gap:0.5rem; justify-content:center; flex-wrap:wrap; margin-top:1.5rem; }
+    .nf-search input[type=search] { min-width:240px; flex:0 1 320px; padding:0.65rem 0.9rem; border-radius:8px;
+      border:1px solid var(--border-strong); background:transparent; color:inherit; font:inherit; }
+    .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
     .nf-actions {
       display: flex;
       gap: 0.75rem;
@@ -76,27 +80,29 @@
       <div class="container">
         <div class="nf-code">404</div>
         <h1 class="nf-h1">This page doesn’t exist.</h1>
-        <p class="nf-p">The page you’re looking for has moved or was removed. No worries, we’ll take you to the homepage in <strong id="nf-count">5</strong> seconds.</p>
+        <p class="nf-p">The page you’re looking for has moved or was removed. Pick where you’d like to go next, or search the site.</p>
         <div class="nf-actions">
-          <a href="/" class="btn btn-primary">Take me home now</a>
+          <a href="/" class="btn btn-primary">Back to homepage</a>
+          <a href="/consulting.html" class="btn btn-secondary">Consulting</a>
+          <a href="/training.html" class="btn btn-secondary">Training</a>
+          <a href="/blog.html" class="btn btn-secondary">Blog</a>
           <a href="/resume.html" class="btn btn-secondary">Resume</a>
           <a href="/contact.html" class="btn btn-secondary">Contact</a>
         </div>
+        <form class="nf-search" action="https://www.google.com/search" method="get" role="search">
+          <input type="hidden" name="q" value="site:arjunthakur.dev" id="nf-q">
+          <label for="nf-term" class="sr-only">Search this site</label>
+          <input type="search" id="nf-term" placeholder="Search this site…" required
+                 oninput="document.getElementById('nf-q').value='site:arjunthakur.dev '+this.value">
+          <button type="submit" class="btn btn-secondary">Search</button>
+        </form>
+        <p class="nf-p" style="margin-top:1.5rem">Or browse every page on the <a href="/sitemap.html">site map</a>.</p>
       </div>
     </section>
   </main>
 
 {% include footer.html %}
 
-  <script>
-    (function () {
-      var n = 5, el = document.getElementById('nf-count');
-      var t = setInterval(function () {
-        n--; if (el) el.textContent = n;
-        if (n <= 0) { clearInterval(t); window.location.replace('/'); }
-      }, 1000);
-    })();
-  </script>
   <script src="/js/main.js?v=20260702-1" defer></script>
 </body>
 </html>
