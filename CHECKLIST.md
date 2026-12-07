@@ -123,4 +123,5 @@ but these still apply:
 ```powershell
 .\git.ps1 "Add blog: <title>"
 ```
-Runs pull → add . → status → commit → push.
+Runs pull (`--rebase --autostash`) → add . → status → commit → push, and stops on a failed pull or push.
+From any other folder (e.g. `D:\git`), use the full path: `& 'D:\git\thakurarjun247.github.io\git.ps1' "message"`.
