@@ -346,7 +346,7 @@
 
   <url>
     <loc>https://arjunthakur.dev/sitemap.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -425,11 +425,5 @@
     <priority>0.6</priority>
   </url>
 
-  <url>
-    <loc>https://arjunthakur.dev/team.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
 
 </urlset>
