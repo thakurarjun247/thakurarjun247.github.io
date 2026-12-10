@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — AI/LLM-friendly profile">
-  <link rel="stylesheet" href="css/style.css?v=20261210-2">
+  <link rel="stylesheet" href="css/style.css?v=20261210-3">
 
   <!-- JSON-LD: ContactPage -->
   <script type="application/ld+json">
@@ -198,7 +198,18 @@
                 var host = ''; try { host = new URL(e.origin).hostname; } catch (_) {}
                 if (/(^|\.)calendly\.com$/.test(host) && e.data && typeof e.data.event === 'string' && e.data.event.indexOf('calendly.') === 0) done();
               });
-              setTimeout(done, 15000);
+              // Calendly's ready message can be slow or absent: also clear shortly after the iframe loads.
+              function watchIframe() {
+                var f = wrap.querySelector('iframe');
+                if (!f) return false;
+                f.addEventListener('load', function () { setTimeout(done, 1200); });
+                return true;
+              }
+              if (!watchIframe()) {
+                new MutationObserver(function (_, obs) { if (watchIframe()) obs.disconnect(); })
+                  .observe(wrap, { childList: true, subtree: true });
+              }
+              setTimeout(done, 20000);
             })();
           </script>
         </div>
