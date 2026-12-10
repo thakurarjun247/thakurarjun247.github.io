@@ -17,6 +17,12 @@ Independent AI Consultant & Trainer at ArjunThakur.dev (May 2025 – Present)
 AI solution design, demos and proofs of concept, and corporate AI training: a voice-based RAG proof of concept
 for the software arm of a global electronics company, LLM / SLM and agentic AI training for enterprise engineering
 teams, and an AI video-content proof of concept for a German retail client (n8n workflows, video AI APIs).
+Ongoing since Aug 2026 (German retail client): AI technical architect for a social-commerce platform that turns
+products into shoppable, multilingual Instagram Reels with two consistent AI brand characters. Discovery, solution
+architecture (Python / FastAPI, PostgreSQL, LangGraph agents, n8n, Next.js dashboards, swappable LLM, video, voice and
+lip-sync models), EU AI Act labelling and ad disclosure by design, a live demo (product → AI script → brand-rule checks
+→ lip-synced Reel in English, German and Spanish), a video-model benchmark (AWS Bedrock vs Google Veo, quality and
+cost per Reel) and the MVP proposal.
 
 ## Core Expertise
 
