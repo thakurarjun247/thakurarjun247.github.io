@@ -21,3 +21,10 @@
       <p class="footer-locations">AI training, consulting &amp; speaking — remote worldwide, and available on-site across India (Bengaluru, Delhi NCR / Gurgaon, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad) and internationally, including Dubai / UAE, Singapore, Germany &amp; the EU, the UK, the USA, Saudi Arabia, Qatar, Canada &amp; Australia.</p>
     </div>
   </footer>
+
+  {% unless page.url == '/contact.html' or page.url == '/contact' %}
+  <a href="/contact.html" class="fab-contact" aria-label="Contact Arjun">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    <span>Contact Arjun</span>
+  </a>
+  {% endunless %}

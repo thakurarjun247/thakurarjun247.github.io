@@ -3396,8 +3396,8 @@ a.contact-method:hover .contact-go { color: var(--primary-color); transform: tra
 .contact-block { min-width: 0; scroll-margin-top: 90px; }
 .contact-channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; margin-bottom: 0; }
 .contact-channels .contact-method { margin-bottom: 0; }
-.contact-channels .channel-primary { grid-column: 1 / -1; border-color: #25d366; }
-.contact-channels .channel-primary .contact-value { color: #25d366; font-weight: 600; }
+.contact-channels .channel-wa .contact-value { color: #25d366; font-weight: 600; }
+.contact-channels .contact-icon svg { display: block; width: 40px; height: 40px; }
 .contact-book > p { color: var(--text-secondary); line-height: 1.6; margin: -0.5rem 0 1.25rem; }
 .calendly-inline-widget { min-width: 280px; height: 700px; border-radius: 12px; overflow: hidden; background: var(--card-bg); border: 1px solid rgba(34,211,238,0.25); }
 /* Free Calendly ignores colour params: invert the light widget into dark */
@@ -3408,3 +3408,30 @@ a.contact-method:hover .contact-go { color: var(--primary-color); transform: tra
     .contact-channels { grid-template-columns: minmax(0, 1fr); }
     .calendly-inline-widget { height: 1050px; min-width: 0; }
 }
+
+/* Contact cards: obvious, tappable action pill */
+.contact-channels a.contact-method { cursor: pointer; min-height: 72px; }
+.contact-channels .contact-go { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.45rem 0.8rem; border-radius: 999px; background: rgba(34,211,238,0.12); color: var(--primary-color); font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+.contact-channels a.contact-method:hover .contact-go,
+.contact-channels a.contact-method:focus-visible .contact-go { background: var(--primary-color); color: var(--dark-bg); transform: none; }
+.contact-channels a.contact-method:hover .contact-go svg { transform: translateX(2px); }
+.contact-channels .contact-go svg { transition: transform 0.2s; }
+.contact-channels a.contact-method:active { transform: scale(0.99); }
+.contact-channels .channel-wa .contact-go { background: rgba(37,211,102,0.14); color: #25d366; }
+.contact-channels a.channel-wa:hover .contact-go { background: #25d366; color: #0b0f15; }
+.contact-channels .contact-value { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+    .contact-channels .contact-go-label { display: none; }
+    .contact-channels .contact-go { width: 36px; height: 36px; padding: 0; justify-content: center; background: var(--primary-color); color: var(--dark-bg); }
+    .contact-channels .channel-wa .contact-go { background: #25d366; color: #0b0f15; }
+}
+
+/* ── Sitewide floating "Book a call" button ── */
+.fab-contact { position: fixed; right: max(1.25rem, env(safe-area-inset-right)); bottom: max(1.25rem, env(safe-area-inset-bottom)); z-index: 900; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.2rem; border-radius: 999px; background: var(--primary-color); color: var(--dark-bg); font-weight: 700; font-size: 0.95rem; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,0.45), 0 0 0 1px rgba(34,211,238,0.35); transition: transform 0.2s, box-shadow 0.2s; }
+.fab-contact:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(0,0,0,0.5), 0 0 0 4px rgba(34,211,238,0.25); color: var(--dark-bg); }
+.fab-contact:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.footer { padding-bottom: 5.5rem; }
+@media (max-width: 480px) { .fab-contact { padding: 0.75rem 1rem; font-size: 0.9rem; right: 1rem; bottom: 1rem; } }
+@media print { .fab-contact { display: none; } }
+.calendly-fallback { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--text-secondary); text-align: center; }
+.calendly-fallback a { color: var(--primary-color); }
