@@ -39,11 +39,13 @@
   <link rel="manifest" href="/images/favicon/site.webmanifest">
   <link rel="preconnect" href="https://docs.google.com" crossorigin>
   <link rel="dns-prefetch" href="https://docs.google.com">
+  <link rel="preconnect" href="https://calendly.com">
+  <link rel="preconnect" href="https://assets.calendly.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — AI/LLM-friendly profile">
-  <link rel="stylesheet" href="css/style.css?v=20261210-1">
+  <link rel="stylesheet" href="css/style.css?v=20261210-2">
 
   <!-- JSON-LD: ContactPage -->
   <script type="application/ld+json">
@@ -181,9 +183,24 @@
         <div id="book" class="contact-block contact-book">
           <h2>Prefer a video meeting?</h2>
           <p>Pick a slot for a free 15-minute intro call. Times show in your time zone.</p>
-          <div class="calendly-inline-widget" data-url="https://calendly.com/arjun-arjunthakur/intro-call?hide_gdpr_banner=1&amp;hide_landing_page_details=1&amp;background_color=11161e&amp;text_color=e6edf3&amp;primary_color=22d3ee" aria-label="Book a free 15-minute video meeting"></div>
+          <div class="calendly-wrap">
+            <div class="calendly-loading" aria-hidden="true"><span class="calendly-spinner-ring"></span><span>Loading available time slots…</span></div>
+            <div class="calendly-inline-widget" data-url="https://calendly.com/arjun-arjunthakur/intro-call?hide_gdpr_banner=1&amp;hide_landing_page_details=1&amp;background_color=11161e&amp;text_color=e6edf3&amp;primary_color=22d3ee" aria-label="Book a free 15-minute video meeting"></div>
+          </div>
           <p class="calendly-fallback">Calendar not loading? <a href="https://calendly.com/arjun-arjunthakur/intro-call" target="_blank" rel="noopener">Book a free intro call →</a></p>
           <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+          <script>
+            (function () {
+              var wrap = document.querySelector('.calendly-wrap');
+              if (!wrap) return;
+              function done() { wrap.classList.add('is-loaded'); }
+              window.addEventListener('message', function (e) {
+                var host = ''; try { host = new URL(e.origin).hostname; } catch (_) {}
+                if (/(^|\.)calendly\.com$/.test(host) && e.data && typeof e.data.event === 'string' && e.data.event.indexOf('calendly.') === 0) done();
+              });
+              setTimeout(done, 15000);
+            })();
+          </script>
         </div>
 
         <!-- 3. Form -->
