@@ -3390,3 +3390,21 @@ a.contact-method:hover .contact-go { color: var(--primary-color); transform: tra
     .nav-menu a, .nav-menu .nav-current { font-size: 0.8rem !important; }
     .logo { font-size: 1.05rem !important; }
 }
+
+/* ── Contact page: stacked layout (channels → Calendly → form) ── */
+.contact-stack { display: flex; flex-direction: column; gap: 3rem; max-width: 960px; margin: 0 auto; }
+.contact-block { min-width: 0; scroll-margin-top: 90px; }
+.contact-channels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; margin-bottom: 0; }
+.contact-channels .contact-method { margin-bottom: 0; }
+.contact-channels .channel-primary { grid-column: 1 / -1; border-color: #25d366; }
+.contact-channels .channel-primary .contact-value { color: #25d366; font-weight: 600; }
+.contact-book > p { color: var(--text-secondary); line-height: 1.6; margin: -0.5rem 0 1.25rem; }
+.calendly-inline-widget { min-width: 280px; height: 700px; border-radius: 12px; overflow: hidden; background: var(--card-bg); border: 1px solid rgba(34,211,238,0.25); }
+/* Free Calendly ignores colour params: invert the light widget into dark */
+.calendly-inline-widget iframe { filter: invert(0.92) hue-rotate(180deg); }
+.contact-form-container.contact-block { max-width: 760px; width: 100%; margin: 0 auto; }
+@media (max-width: 600px) {
+    .contact-stack { gap: 2.25rem; }
+    .contact-channels { grid-template-columns: minmax(0, 1fr); }
+    .calendly-inline-widget { height: 1050px; min-width: 0; }
+}
